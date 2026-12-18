@@ -1,5 +1,5 @@
 create database magic
-character set utf8mb4
+character set utf8
 collate utf8mb4_general_ci;
 
 
@@ -20,6 +20,6 @@ create table card (
     toughness int
 )
 engine=InnoDB
-default charset=utf8mb4
-collate=utf8mb4_general_ci;
+default charset=utf8
+collate=utf8_general_ci;
 
