@@ -1,6 +1,6 @@
 <?php 
 
-namespace models;
+namespace service;
 
 use models\Card;
 use models\CardDAO;
@@ -16,7 +16,7 @@ class CardService{
     }
 
     public function getCardById(string $id): Card {
-        return $this->toCard($this->cardDAO->getCardById($id));
+        return $this->toCard($this->cardDAO->getById($id));
 
     }
 

@@ -1,6 +1,9 @@
 {
     "autoload": {
-"psr-4": { "helpers\\": ["helpers/"],"controllers\\": ["controllers/"] }
+"psr-4": { "helpers\\": ["helpers/"],"controllers\\": ["controllers/"], 
+            "config\\": "config/",
+            "models\\": "models/",
+            "service\\": "service/"}
 },
     "require": {
         "twig/twig": "^3.27.1"
