@@ -35,7 +35,7 @@ class Config {
                     $cheminFichier = "Config/prod.ini";
                     break;
                 case ConfigMode::TESTMODE:
-                    $cheminFichier = "../Config/tests.ini"; // car doit partir du sous dossier /tests
+                    $cheminFichier = "../Config/test.ini"; // car doit partir du sous dossier /tests
                     break;
                 default:
                     $cheminFichier = "Config/default.ini";
